@@ -2,17 +2,17 @@
   "_comment": "Non-secret runtime configuration. Secrets (tokens, API keys) live in .env and are never read from this file. Edit here for model/routing/timing changes; an env var of the same name still overrides for one-off runs.",
   "ai": {
     "base_url": "https://api.inferenceport.ai/v1",
-    "model": "deepseek-v4.1-flash-1017",
+    "model": "minimax-m3",
     "fallback_models": [
       "gpt-6-luna",
       "gpt-5.6-luna",
       "lightning"
     ],
-    "embed_model": "text-embedding-3-small",
-    "decision_model": "microsoft/decision-1",
+    "embed_model": "cohere-embed-v5-fast",
+    "decision_model": "microsoft/decision-1.1",
     "jobs": {
-      "dream": "gemini-4-hydrogen",
-      "soul": "gemini-4-hydrogen",
+      "dream": "gpt-5.4-nano",
+      "soul": "gpt-5.4-nano",
       "reflect": "gpt-5.6-luna",
       "rag": "gpt-5.6-luna"
     },
